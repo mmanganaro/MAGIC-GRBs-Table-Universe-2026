@@ -1,17 +1,662 @@
 {
-  "8447519": {
-    "main_id": "Fermi bn140206304",
+  "10199851": {
+    "main_id": "GRB 160310A",
     "names": [
-      "GRB 140206A"
+      "GRB 160310A"
     ],
-    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn140206304",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160310A",
     "otype": "gB",
     "object_type": "Gamma-ray Burst",
-    "ra_deg": 145.32041666666666,
-    "dec_deg": 66.76186111111112,
-    "redshift": 2.739,
+    "ra_deg": 98.82220833333334,
+    "dec_deg": -7.2155555555555555,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-04-23"
+  },
+  "10199862": {
+    "main_id": "GRB 160313A",
+    "names": [
+      "GRB 160313A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160313A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 183.79662499999998,
+    "dec_deg": 57.28361111111111,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "10220915": {
+    "main_id": "GRB 160504A",
+    "names": [
+      "GRB 160504A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160504A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 170.07220833333332,
+    "dec_deg": 56.0015,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-09-16"
+  },
+  "10224817": {
+    "main_id": "GRB 160623A",
+    "names": [
+      "GRB 160623A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160623A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 315.29808333333335,
+    "dec_deg": 42.22097222222223,
+    "redshift": 0.367,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-07-24"
+  },
+  "10224820": {
+    "main_id": "GRB 160625B",
+    "names": [
+      "GRB 160625B"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160625B",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 308.598625,
+    "dec_deg": 6.91975,
+    "redshift": 1.406,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-10-07"
+  },
+  "10605659": {
+    "main_id": "Fermi bn160821937",
+    "names": [
+      "GRB 160821B"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn160821937",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 279.97729166666664,
+    "dec_deg": 62.39176388888889,
+    "redshift": 0.16,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-10-13"
+  },
+  "10616574": {
+    "main_id": "GRB 160927A",
+    "names": [
+      "GRB 160927A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160927A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 256.2424583333333,
+    "dec_deg": 17.33202777777778,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-04-09"
+  },
+  "11296809": {
+    "main_id": "Fermi bn161229878",
+    "names": [
+      "GRB 161229A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn161229878",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 81,
+    "dec_deg": 6.3,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-02-27"
+  },
+  "11572490": {
+    "main_id": "Fermi bn170728961",
+    "names": [
+      "GRB 170728B"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn170728961",
+    "otype": "G",
+    "object_type": "Galaxy",
+    "ra_deg": 237.98137083333336,
+    "dec_deg": 70.12278833333333,
+    "redshift": 1.272,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-05-07"
+  },
+  "11603592": {
+    "main_id": "GRB 171020A",
+    "names": [
+      "GRB 171020A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20171020A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 39.24841666666667,
+    "dec_deg": 15.204055555555554,
+    "redshift": 1.87,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-08-24"
+  },
+  "12473210": {
+    "main_id": "GRB 180512A",
+    "names": [
+      "GRB 180512A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20180512A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 201.93799999999993,
+    "dec_deg": 21.403444444444442,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-04-23"
+  },
+  "12486882": {
+    "main_id": "GRB 180715A",
+    "names": [
+      "GRB 180715A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20180715A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 235.08541666666667,
+    "dec_deg": -0.8993333333333333,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "12548643": {
+    "main_id": "GRB 180720C",
+    "names": [
+      "GRB 180720C"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20180720C",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 265.6359583333333,
+    "dec_deg": -26.629194444444444,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "12660872": {
+    "main_id": "GRB 180904A",
+    "names": [
+      "GRB 180904A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20180904A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 274.24975,
+    "dec_deg": 46.629694444444446,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "13313170": {
+    "main_id": "GRB 181225A",
+    "names": [
+      "GRB 181225A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20181225A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 348.0718503626626,
+    "dec_deg": -9.481832237189675,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "13313207": {
+    "main_id": "GRB 190114C",
+    "names": [
+      "GRB 190114C"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20190114C",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 54.50491666666667,
+    "dec_deg": -26.946611111111114,
+    "redshift": 0.4245,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-10-06"
+  },
+  "14903009": {
+    "main_id": "GRB 150213A",
+    "names": [
+      "GRB 150213A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20150213A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 95.3,
+    "dec_deg": -4.8,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-26"
+  },
+  "15283856": {
+    "main_id": "Fermi bn160509374",
+    "names": [
+      "GRB 160509A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn160509374",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 311.75375,
+    "dec_deg": 76.10836111111111,
+    "redshift": 1.17,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-09-22"
+  },
+  "15904738": {
+    "main_id": "GRB 201015A",
+    "names": [
+      "GRB 201015A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20201015A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 354.3184583333333,
+    "dec_deg": 53.416,
+    "redshift": 0.426,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-10-02"
+  },
+  "16016928": {
+    "main_id": "GRB 201216C",
+    "names": [
+      "GRB 201216C"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20201216C",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 16.370333333333335,
+    "dec_deg": 16.516111111111112,
+    "redshift": 1.1,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-10-02"
+  },
+  "16491250": {
+    "main_id": "SN 2019oyw",
+    "names": [
+      "GRB 190829A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=SN%202019oyw",
+    "otype": "SN*",
+    "object_type": "SuperNova",
+    "ra_deg": 44.543791666666664,
+    "dec_deg": -8.957555555555556,
+    "redshift": 0.0785,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-09-21"
+  },
+  "16629731": {
+    "main_id": "Fermi bn170921168",
+    "names": [
+      "GRB 170921B"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn170921168",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 132.375,
+    "dec_deg": 57.05694444444444,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "16629733": {
+    "main_id": "Fermi bn171210493",
+    "names": [
+      "GRB 171210A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn171210493",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 335.29,
+    "dec_deg": 24.439999999999998,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "278225": {
+    "main_id": "GRB 050713A",
+    "names": [
+      "GRB 050713A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20050713A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 320.53970833333335,
+    "dec_deg": 77.0748611111111,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-01-16"
+  },
+  "4145168": {
+    "main_id": "GRB 080430",
+    "names": [
+      "GRB 080430"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20080430",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 165.31095833333336,
+    "dec_deg": 51.6855,
+    "redshift": 0.767,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-05-07"
+  },
+  "4694762": {
+    "main_id": "GRB 090102",
+    "names": [
+      "GRB 090102"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20090102",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 128.24791666666667,
+    "dec_deg": 33.10713888888889,
+    "redshift": 1.547,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-09-16"
+  },
+  "8050817": {
+    "main_id": "Fermi bn130502743",
+    "names": [
+      "GRB 130502A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn130502743",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 138.56887500000002,
+    "dec_deg": -0.12336111111111112,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-04-23"
+  },
+  "8050819": {
+    "main_id": "GRB 130504A",
+    "names": [
+      "GRB 130504A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20130504A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 272.4562083333333,
+    "dec_deg": -16.313499999999998,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-23"
+  },
+  "8227408": {
+    "main_id": "GRB 130606A",
+    "names": [
+      "GRB 130606A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20130606A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 249.39633333333336,
+    "dec_deg": 29.796222222222223,
+    "redshift": 5.911,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-09-16"
+  },
+  "8227418": {
+    "main_id": "Fermi bn130612141",
+    "names": [
+      "GRB 130612A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn130612141",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 259.7942916666666,
+    "dec_deg": 16.719944444444444,
+    "redshift": 2.006,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-05-07"
+  },
+  "8275511": {
+    "main_id": "GRB 130701A",
+    "names": [
+      "GRB 130701A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20130701A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 357.22937500000006,
+    "dec_deg": 36.100333333333325,
+    "redshift": 1.155,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-05-07"
+  },
+  "8382970": {
+    "main_id": "Fermi bn130903033",
+    "names": [
+      "GRB 130903A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn130903033",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 82.13012499999999,
+    "dec_deg": -0.12666666666666668,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-11-20"
+  },
+  "8397996": {
+    "main_id": "GRB 131030A",
+    "names": [
+      "GRB 131030A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20131030A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 345.06725,
+    "dec_deg": -5.368111111111111,
+    "redshift": 1.293,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-08"
+  },
+  "8594213": {
+    "main_id": "GRB 140430A",
+    "names": [
+      "GRB 140430A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20140430A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 102.93575,
+    "dec_deg": 23.023749999999996,
+    "redshift": 1.6,
     "distance": null,
     "distance_unit": null,
     "update_date": "2026-09-11"
+  },
+  "8680795": {
+    "main_id": "Fermi bn140709051",
+    "names": [
+      "GRB 140709A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn140709051",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 304.6623333333334,
+    "dec_deg": 51.22497222222223,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-23"
+  },
+  "9049343": {
+    "main_id": "GRB 140930B",
+    "names": [
+      "GRB 140930B"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20140930B",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 6.347500000000001,
+    "dec_deg": 24.294916666666673,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-04-09"
+  },
+  "9053997": {
+    "main_id": "GRB 141026A",
+    "names": [
+      "GRB 141026A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20141026A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 44.08454166666667,
+    "dec_deg": 26.928444444444448,
+    "redshift": 3.35,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-23"
+  },
+  "9059186": {
+    "main_id": "Fermi bn141220252",
+    "names": [
+      "GRB 141220A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn141220252",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 195.06541666666666,
+    "dec_deg": 32.146444444444434,
+    "redshift": 1.3195,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-08-24"
+  },
+  "9601992": {
+    "main_id": "GRB 150428A",
+    "names": [
+      "GRB 150428A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20150428A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 188.53841666666668,
+    "dec_deg": 6.953666666666667,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "9601993": {
+    "main_id": "GRB 150428B",
+    "names": [
+      "GRB 150428B"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20150428B",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 292.63941666666665,
+    "dec_deg": 4.125499999999999,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-23"
+  },
+  "9691909": {
+    "main_id": "GRB 150819A",
+    "names": [
+      "GRB 150819A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20150819A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 42.33308333333333,
+    "dec_deg": 9.807527777777779,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "9698691": {
+    "main_id": "GRB 151118A",
+    "names": [
+      "GRB 151118A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20151118A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 57.171499999999995,
+    "dec_deg": 65.90166666666667,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2025-09-26"
+  },
+  "9701324": {
+    "main_id": "GRB 151215A",
+    "names": [
+      "GRB 151215A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20151215A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 93.58416666666668,
+    "dec_deg": 35.51619444444445,
+    "redshift": 2.59,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-08-24"
+  },
+  "9905713": {
+    "main_id": "GRB 160119A",
+    "names": [
+      "GRB 160119A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=GRB%20160119A",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 211.92195833333332,
+    "dec_deg": 20.460916666666662,
+    "redshift": null,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-06-23"
   }
 }
