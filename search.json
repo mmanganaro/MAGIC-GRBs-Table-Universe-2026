@@ -28,6 +28,27 @@
     "text": "Column definitions and notes\n\nz: redshift; Unknown denotes an unreported redshift in the source table.\nDelay: time between the trigger T0 and the start of MAGIC observations.\nObs. time: observation duration as reported in the source table.\nEnergy range: energy interval used in the MAGIC analysis, in GeV. &gt;140 is a lower threshold, not a finite interval.\nFmax: maximum flux or reported flux upper limit, in erg cm⁻² s⁻¹, depending on the detection status. Values may refer to different analysis intervals and assumptions.\nZenith angle: range of observing zenith angles, in degrees.\nDetection: Detected, hint of detection, UL (upper limit), or ULs (upper limits), as in the original table.\n* marks values awaiting publication in Suda et al. (2026), as indicated in the source table.\n\nThe ASCII file uses tabs as delimiters, NA for unavailable values, and scientific notation (e.g. 5e-8). energy_kind distinguishes a finite range, a strict lower threshold (gt), and pending values. Multiple reference IDs are separated by semicolons and match the BibTeX keys. GRB identifiers should be read as strings to retain leading zeros.\nImportant: The values are reproduced from the supplied compilation. Consult the original publications before using them for quantitative comparisons, as analysis assumptions (e.g. spectrum and redshift) may differ. No unit conversions or scientific corrections have been applied.\n\nMAGIC detection of GRB 201216C at z = 1.1. BibTeX key: 2024MNRAS.527.5856A.\n\n\n\n\n\\(\\)"
   },
   {
+    "objectID": "doc/Examples/example3.html",
+    "href": "doc/Examples/example3.html",
+    "title": "How to make dynamic tables",
+    "section": "",
+    "text": "Standard Markdown tables, as shown in the Quarto Markdown Guide, work well for small static datasets. For larger tables that readers need to search, sort, or filter, this template provides the dynamic-tables filter. It reads data from CSV, TSV, and other delimited text files."
+  },
+  {
+    "objectID": "doc/Examples/example3.html#global-options",
+    "href": "doc/Examples/example3.html#global-options",
+    "title": "How to make dynamic tables",
+    "section": "Global Options",
+    "text": "Global Options\nWrite table options as key: value lines inside the block.\n\nsrc sets the path to the data file (required).\ndelimiter sets the separator between fields. The default is a comma for CSV and one or more tabs for other files. Use tab, space, or whitespace for runs of tabs, spaces, or either. Quote a literal delimiter, as in delimiter: \", \". Use delimiter: \"\\t\" for a single tab.\ncomment sets the marker for comment lines. It defaults to #. Use comment: \"%\" for a file with percent-sign comments.\nheader-row defaults to true, which reads column headings from the first record after comments and blank lines. Use header-row: false to keep that record as data.\nsearchable shows or hides the search bar above the table (true or false, default true).\nsortable enables or disables sorting across all columns (true or false, default true).\nper-page sets the initial number of rows per page (default 15). The page controls appear when more rows are available.\ndec-range: [min, max] sets when numbers use ordinary decimals. The default is [0.01, 100]. Nonzero magnitudes below the lower cutoff or at least the upper cutoff use scientific notation. The rule applies to the whole table, after any unit conversion."
+  },
+  {
+    "objectID": "doc/Examples/example3.html#column-options",
+    "href": "doc/Examples/example3.html#column-options",
+    "title": "How to make dynamic tables",
+    "section": "Column Options",
+    "text": "Column Options\nWrite column options on a col N: line. The first column is col 0:. Separate options on the same line with commas.\n\nValues\n\nvalue=... sets the value used for display, sorting, and filtering. Use {input} for the value read from the file.\nWrite an unquoted formula for a numeric transformation, as in value=1/{input}. Formulas use the same math functions as dynamic plots. A blank input or a nonfinite result leaves the entry empty.\nUse a quoted template for text or inline Markdown. For example, value=\"[@{input}]\" makes a citation from a bibliography key, and value=\"[{input}]{.simbad}\" looks up a source by name. Both use the same citation and source previews as the text.\nUse value(sep: \";\") for fields that contain several entries. Add a formula or template after = to apply it to each entry, as in value(sep: \";\")=\"[GRB {input}]{.simbad}\" for a list of burst numbers.\nnumber and string choose numeric or alphabetical sorting. The table normally detects the type from the values.\n\n\n\nPresentation\n\nheader=... sets the displayed column heading. You can use it with either header-row setting. Quote headings that contain commas. Math also works, as in header=$m$.\ndisplay=\"...\" formats each value shown in the cell. Use {value} to insert it into the template, as in display=\"≈ {value}°\". Use {value,2} to show a number with two decimal places. In a list cell, the template applies to each entry. Sorting and filtering still use the stored values.\nUse display(dec: \"...\", sci: \"...\", dec-range: [min, max]) to choose a template by notation. Include the arguments you want to set. An omitted dec or sci template uses the built-in format for that form. For example, display(dec: \"${value,2}$\", sci: \"${value.sci.m,2} \\cdot 10^{{value.sci.e}}$\") uses LaTeX in both cases. The mantissa defaults to two decimal places, and the exponent follows its rounding. Set dec-range inside display(...) to override the table range for that column.\nGive each column one display option, using either display=\"...\" or display(...). To change only the cutoffs, use display(dec-range: [0.1, 1000]).\nunits(deg: 1, arcsec: 3600) adds a unit selector to a numeric column. Each choice gives a label and a positive, finite multiplier. The first choice is selected on page load. The table scales the number before applying display=.\n\nSwitch between degrees and arcseconds in the right ascension column below. The display template uses two decimal places in either unit. When a cell lists several source names, each name gets its own link.\n~~~ {.dynamic-table}\nsrc: data/Examples/example-table.csv\ndelimiter: \", \"\nper-page: 4\ncol 1: value(sep: \";\")=\"[{input}]{.simbad}\"\ncol 2: header=$\\alpha$, units(deg: 1, arcsec: 3600), display=\"${value,2}$\"\ncol 3: value=\"[@{input}]\"\n~~~\n\n\n\nCrab NebulaM 1\n\n\nGRB 140206A\n\n\nLHAASO J2032+4102\n\n\nMrk 501\n\n\nPKS 2155-304\n\n\n[1]\n\n\n[2]\n\n\n[3]\n\n\n[4]\n\n\n[5]\n\n\n\n\nInteraction\n\nsortable=true and sortable=false override the table’s sorting setting for one column.\nfilter builds a menu from the distinct values in the column. To supply your own choices, write filter(Label: value, Other label: first | second). The second choice matches either first or second. In a list cell, a match on any entry keeps the row visible.\n\nUse a named filter when several values belong under one choice. Here, Other gamma-ray sources includes the supernova remnant and the Galactic gamma-ray source. Right ascension starts in hours and uses scientific notation when you switch to arcseconds. The column sets its own cutoffs and uses \\cdot in the scientific template. Set sortable: false for the table and sortable=true on right ascension to let readers sort only by that column.\n~~~ {.dynamic-table}\nsrc: data/Examples/example-table.csv\ndelimiter: \", \"\nsortable: false\nper-page: 4\ncol 0: filter(Bursts: Gamma-ray burst, Blazars: Blazar, Other gamma-ray sources: Supernova remnant | Galactic gamma-ray source)\ncol 1: value(sep: \";\")=\"[{input}]{.simbad}\"\ncol 2: value={input}/15, header=$\\alpha$, units(h: 1, deg: 15, arcsec: 54000), display(dec: \"${value,2}$\", sci: \"${value.sci.m,2} \\cdot 10^{{value.sci.e}}$\", dec-range: [0.01, 1000]), sortable=true\ncol 3: value=\"[@{input}]\"\n~~~\n\n\n\nCrab NebulaM 1\n\n\nGRB 140206A\n\n\nLHAASO J2032+4102\n\n\nMrk 501\n\n\nPKS 2155-304\n\n\n[1]\n\n\n[2]\n\n\n[3]\n\n\n[4]\n\n\n[5]\n\n\n\n\n\n\\(\\)"
+  },
+  {
     "objectID": "doc/Examples/example6.html",
     "href": "doc/Examples/example6.html",
     "title": "How to look up references and sources",
@@ -40,6 +61,41 @@
     "title": "How to look up references and sources",
     "section": "Local Source Catalog",
     "text": "Local Source Catalog\nTo use your own catalog, set its path in _quarto.yml.\nsource-catalog: data/sources.json\nGive each object an ID, a main name, a list of aliases, and a URL. You can also include details such as the object type, coordinates, distance, and redshift. For example, you could add the Crab Nebula as follows.\n{\n  \"795871\": {\n    \"main_id\": \"M   1\",\n    \"names\": [\"Crab Nebula\"],\n    \"url\": \"https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=M%20%20%201\",\n    \"object_type\": \"Supernova remnant\",\n    \"ra_deg\": 83.6324,\n    \"dec_deg\": 22.0174,\n    \"distance\": 2,\n    \"distance_unit\": \"kpc\"\n  }\n}"
+  },
+  {
+    "objectID": "doc/Examples/example1.html",
+    "href": "doc/Examples/example1.html",
+    "title": "How to write in Quarto Markdown",
+    "section": "",
+    "text": "GitHub Pages transforms plain text files into HTML webpages. In this template, files use the .qmd extension and follow Quarto Markdown syntax. Below are examples of the most commonly used formatting structures."
+  },
+  {
+    "objectID": "doc/Examples/example1.html#this-is-a-subsection",
+    "href": "doc/Examples/example1.html#this-is-a-subsection",
+    "title": "How to write in Quarto Markdown",
+    "section": "This is a subsection",
+    "text": "This is a subsection\n\nThis is a sub-subsection\nTo make a section cross-referenceable, append an identifier starting with #sec- to the header. For example, typing ## Mathematical Equations {#sec-maths} allows the section to be referenced anywhere in the document using @sec-maths."
+  },
+  {
+    "objectID": "doc/Examples/example1.html#footnotes",
+    "href": "doc/Examples/example1.html#footnotes",
+    "title": "How to write in Quarto Markdown",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nFor example, this is a footnote.↩︎"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About this Wiki",
+    "section": "",
+    "text": "MKReyesH"
+  },
+  {
+    "objectID": "about.html#ai-assistance",
+    "href": "about.html#ai-assistance",
+    "title": "About this Wiki",
+    "section": "AI assistance",
+    "text": "AI assistance\nGemini for Education, accessed through a university Google Workspace for Education account, and ChatGPT, accessed through ChatGPT for Academic Researchers, assisted with writing and revising the template’s filters."
   },
   {
     "objectID": "doc/Examples/example5.html",
@@ -68,69 +124,6 @@
     "title": "How to make dynamic diagrams",
     "section": "Mapping a Folder",
     "text": "Mapping a Folder\nWith layout: network, set source to a folder path relative to the Quarto project. For example, source: doc maps the .qmd articles under doc/. The map draws arrows from the links between articles in that folder. Each node shows the article’s title from its YAML header, or the file name without .qmd when the article has no title. Click a node to open its article.\nFor a crowded network, increase spacing above its default of 1. For example, spacing: 1.4 increases the collision spacing and the gap the layout aims for between linked nodes by 40%. The final gaps depend on how the forces balance. When the map opens, the layout compares its proportions with the canvas and spreads the nodes horizontally or vertically to make better use of the available space.\nNodes are colored by folder depth. Depth 1 contains the articles directly inside the selected folder, and depth 2 contains the articles one subfolder down.\nWhen nodes are sized by their links, each depth gets its own size range. Shallower nodes get the larger sizes. Within a depth, higher link counts make a node larger, with the first few links having the most effect. With size: net, a node with equal incoming and outgoing counts gets the middle of its depth’s area range. More incoming than outgoing links make it larger, and more outgoing than incoming links make it smaller. Use size: uniform to give nodes of the same shape the same size at every depth.\n\nStyling with Selection Rules\nUse selection rules to style groups of nodes. Start with depth N: followed by attributes in braces to set the base styling for all nodes at that depth. To mark an exception or highlight a group of articles, give those articles a style name with diagram in their YAML headers. Here is the full header of this page.\n---\ntitle: 'How to make dynamic diagrams'\ndiagram: mytag\n---\nAdd style NAME: to the map block, using the same name as in the article header and putting the attributes in braces. Both kinds of rule accept shape, corner-radius, color, border-color, and border-width. Names can contain letters, digits, underscores, and hyphens. Start the name with a letter, digit, or underscore.\nThe map applies the depth rule first, then replaces any properties set by the named style. If a map has no rule for the article’s style name, the node keeps its depth styling.\nAdd show-legend: true to show legend entries for rules that are used in a folder map and have a label=\"…\" attribute. For example, you can label the named styles and leave the depth rules unlabeled to show only those styles in the legend. Hover over a legend entry or focus it with the keyboard to highlight its nodes. By default, the map hides the legend.\nThe map below sizes nodes by incoming links and uses green circles for the articles directly inside doc/Examples. The mytag style changes this page’s node to amber while keeping its circle shape.\n~~~ {.dynamic-diagram}\nlayout: network\nsource: doc/Examples\nsize: incoming\nhighlight: incoming\nshow-legend: true\ndepth 1: {shape=\"circle\" color=\"#6eea9a\" label=\"Depth 1\"}\nstyle mytag: {color=\"#ffb73b\" border-width=4 label=\"mytag\"}\n~~~\n\n\n\n\n\n\n\\(\\)"
-  },
-  {
-    "objectID": "doc/Examples/example1.html",
-    "href": "doc/Examples/example1.html",
-    "title": "How to write in Quarto Markdown",
-    "section": "",
-    "text": "GitHub Pages transforms plain text files into HTML webpages. In this template, files use the .qmd extension and follow Quarto Markdown syntax. Below are examples of the most commonly used formatting structures."
-  },
-  {
-    "objectID": "doc/Examples/example1.html#this-is-a-subsection",
-    "href": "doc/Examples/example1.html#this-is-a-subsection",
-    "title": "How to write in Quarto Markdown",
-    "section": "This is a subsection",
-    "text": "This is a subsection\n\nThis is a sub-subsection\nTo make a section cross-referenceable, append an identifier starting with #sec- to the header. For example, typing ## Mathematical Equations {#sec-maths} allows the section to be referenced anywhere in the document using @sec-maths."
-  },
-  {
-    "objectID": "doc/Examples/example1.html#footnotes",
-    "href": "doc/Examples/example1.html#footnotes",
-    "title": "How to write in Quarto Markdown",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nFor example, this is a footnote.↩︎"
-  },
-  {
-    "objectID": "doc/Examples/example2.html",
-    "href": "doc/Examples/example2.html",
-    "title": "How to use LaTeX syntax",
-    "section": "",
-    "text": "Scientific articles and notes are often written in LaTeX. In this template, text from a LaTeX document can be used alongside Markdown in the same .qmd file. Start with the YAML header described in the previous guide, then paste the contents of the LaTeX document body below it.\nPandoc reads the LaTeX it recognizes, and Quarto renders it together with the Markdown on the page. The examples below show some common uses, including how LaTeX labels become Quarto cross-references."
-  },
-  {
-    "objectID": "doc/Examples/example2.html#this-is-a-subsection",
-    "href": "doc/Examples/example2.html#this-is-a-subsection",
-    "title": "How to use LaTeX syntax",
-    "section": "This is a subsection",
-    "text": "This is a subsection\n\nThis is a sub-subsection\nA heading can be linked by its identifier. For example, [this section](#sections-and-subsections) links to this section. To give a heading a specific identifier, place a \\label{...} after it. The heading below can be linked with [Figures and Tables](#sec-labeled-content), which takes you to Figures and Tables.\n\\section{Figures and Tables}\n\\label{labeled-content}"
-  },
-  {
-    "objectID": "doc/Examples/example2.html#footnotes",
-    "href": "doc/Examples/example2.html#footnotes",
-    "title": "How to use LaTeX syntax",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nThis footnote was written in LaTeX.↩︎"
-  },
-  {
-    "objectID": "doc/Examples/example3.html",
-    "href": "doc/Examples/example3.html",
-    "title": "How to make dynamic tables",
-    "section": "",
-    "text": "Standard Markdown tables, as shown in the Quarto Markdown Guide, work well for small static datasets. For larger tables that readers need to search, sort, or filter, this template provides the dynamic-tables filter. It reads data from CSV, TSV, and other delimited text files."
-  },
-  {
-    "objectID": "doc/Examples/example3.html#global-options",
-    "href": "doc/Examples/example3.html#global-options",
-    "title": "How to make dynamic tables",
-    "section": "Global Options",
-    "text": "Global Options\nWrite table options as key: value lines inside the block.\n\nsrc sets the path to the data file (required).\ndelimiter sets the separator between fields. The default is a comma for CSV and one or more tabs for other files. Use tab, space, or whitespace for runs of tabs, spaces, or either. Quote a literal delimiter, as in delimiter: \", \". Use delimiter: \"\\t\" for a single tab.\ncomment sets the marker for comment lines. It defaults to #. Use comment: \"%\" for a file with percent-sign comments.\nheader-row defaults to true, which reads column headings from the first record after comments and blank lines. Use header-row: false to keep that record as data.\nsearchable shows or hides the search bar above the table (true or false, default true).\nsortable enables or disables sorting across all columns (true or false, default true).\nper-page sets the initial number of rows per page (default 15). The page controls appear when more rows are available.\ndec-range: [min, max] sets when numbers use ordinary decimals. The default is [0.01, 100]. Nonzero magnitudes below the lower cutoff or at least the upper cutoff use scientific notation. The rule applies to the whole table, after any unit conversion."
-  },
-  {
-    "objectID": "doc/Examples/example3.html#column-options",
-    "href": "doc/Examples/example3.html#column-options",
-    "title": "How to make dynamic tables",
-    "section": "Column Options",
-    "text": "Column Options\nWrite column options on a col N: line. The first column is col 0:. Separate options on the same line with commas.\n\nValues\n\nvalue=... sets the value used for display, sorting, and filtering. Use {input} for the value read from the file.\nWrite an unquoted formula for a numeric transformation, as in value=1/{input}. Formulas use the same math functions as dynamic plots. A blank input or a nonfinite result leaves the entry empty.\nUse a quoted template for text or inline Markdown. For example, value=\"[@{input}]\" makes a citation from a bibliography key, and value=\"[{input}]{.simbad}\" looks up a source by name. Both use the same citation and source previews as the text.\nUse value(sep: \";\") for fields that contain several entries. Add a formula or template after = to apply it to each entry, as in value(sep: \";\")=\"[GRB {input}]{.simbad}\" for a list of burst numbers.\nnumber and string choose numeric or alphabetical sorting. The table normally detects the type from the values.\n\n\n\nPresentation\n\nheader=... sets the displayed column heading. You can use it with either header-row setting. Quote headings that contain commas. Math also works, as in header=$m$.\ndisplay=\"...\" formats each value shown in the cell. Use {value} to insert it into the template, as in display=\"≈ {value}°\". Use {value,2} to show a number with two decimal places. In a list cell, the template applies to each entry. Sorting and filtering still use the stored values.\nUse display(dec: \"...\", sci: \"...\", dec-range: [min, max]) to choose a template by notation. Include the arguments you want to set. An omitted dec or sci template uses the built-in format for that form. For example, display(dec: \"${value,2}$\", sci: \"${value.sci.m,2} \\cdot 10^{{value.sci.e}}$\") uses LaTeX in both cases. The mantissa defaults to two decimal places, and the exponent follows its rounding. Set dec-range inside display(...) to override the table range for that column.\nGive each column one display option, using either display=\"...\" or display(...). To change only the cutoffs, use display(dec-range: [0.1, 1000]).\nunits(deg: 1, arcsec: 3600) adds a unit selector to a numeric column. Each choice gives a label and a positive, finite multiplier. The first choice is selected on page load. The table scales the number before applying display=.\n\nSwitch between degrees and arcseconds in the right ascension column below. The display template uses two decimal places in either unit. When a cell lists several source names, each name gets its own link.\n~~~ {.dynamic-table}\nsrc: data/Examples/example-table.csv\ndelimiter: \", \"\nper-page: 4\ncol 1: value(sep: \";\")=\"[{input}]{.simbad}\"\ncol 2: header=$\\alpha$, units(deg: 1, arcsec: 3600), display=\"${value,2}$\"\ncol 3: value=\"[@{input}]\"\n~~~\n\n\n\nCrab NebulaM 1\n\n\nGRB 140206A\n\n\nLHAASO J2032+4102\n\n\nMrk 501\n\n\nPKS 2155-304\n\n\n[1]\n\n\n[2]\n\n\n[3]\n\n\n[4]\n\n\n[5]\n\n\n\n\nInteraction\n\nsortable=true and sortable=false override the table’s sorting setting for one column.\nfilter builds a menu from the distinct values in the column. To supply your own choices, write filter(Label: value, Other label: first | second). The second choice matches either first or second. In a list cell, a match on any entry keeps the row visible.\n\nUse a named filter when several values belong under one choice. Here, Other gamma-ray sources includes the supernova remnant and the Galactic gamma-ray source. Right ascension starts in hours and uses scientific notation when you switch to arcseconds. The column sets its own cutoffs and uses \\cdot in the scientific template. Set sortable: false for the table and sortable=true on right ascension to let readers sort only by that column.\n~~~ {.dynamic-table}\nsrc: data/Examples/example-table.csv\ndelimiter: \", \"\nsortable: false\nper-page: 4\ncol 0: filter(Bursts: Gamma-ray burst, Blazars: Blazar, Other gamma-ray sources: Supernova remnant | Galactic gamma-ray source)\ncol 1: value(sep: \";\")=\"[{input}]{.simbad}\"\ncol 2: value={input}/15, header=$\\alpha$, units(h: 1, deg: 15, arcsec: 54000), display(dec: \"${value,2}$\", sci: \"${value.sci.m,2} \\cdot 10^{{value.sci.e}}$\", dec-range: [0.01, 1000]), sortable=true\ncol 3: value=\"[@{input}]\"\n~~~\n\n\n\nCrab NebulaM 1\n\n\nGRB 140206A\n\n\nLHAASO J2032+4102\n\n\nMrk 501\n\n\nPKS 2155-304\n\n\n[1]\n\n\n[2]\n\n\n[3]\n\n\n[4]\n\n\n[5]\n\n\n\n\n\n\\(\\)"
   },
   {
     "objectID": "doc/Examples/example4.html",
@@ -175,17 +168,24 @@
     "text": "Shaded Regions\nTo shade a region in a 2D plot, add shade: to the .dynamic-plot block. Write each rule as lower -&gt; upper. At least one boundary must be a curve listed in curves. The other can also be a curve, a constant expression such as 0, or an edge of the plot. Use bottom -&gt; curve below a curve and curve -&gt; top above it.\nThe plot shades where the curves are defined and the lower boundary is at or below the upper one. To fill a closed parametric curve with no gaps, put its ID on both sides of the arrow. Indent the options under each rule.\n\nxrange limits the shading to [min, max] along the x-axis. Use it for rules with different boundaries.\ncolor sets the fill color.\nopacity sets how opaque the fill is (0 to 1, default 0.2).\nlabel adds a legend entry so readers can toggle the shading. It accepts inline LaTeX math.\n\nIn this example, the sliders change the mean and width of the second curve. Shading shows where it sits above the first.\n~~~ {#gauss-fixed .plot-function}\nx: [-4, 6]\nvars:\n  z = (x - 0.5) / 1.1\ny: exp(-0.5 * z**2)\nlabel: $f_1(x)$\ncolor: #1f77b4\n~~~\n\n~~~ {#gauss-moving .plot-function}\nx: [-4, 6]\nsliders:\n  mu: [-1.5, 3.5]\n    steps: 35\n    label: Mean $\\mu$\n    play: true\n  sigma: [0.6, 1.0, 1.4, 1.8]\n    label: Width $\\sigma$\nvars:\n  z = (x - mu) / sigma\ny: 0.85 * exp(-0.5 * z**2)\nlabel: $f_2(x)$\ncolor: #ff7f0e\n~~~\n\n~~~ {.dynamic-plot}\ncurves: gauss-fixed, gauss-moving\nxlabel: $x$\nylabel: Density\nshade:\n  gauss-fixed -&gt; gauss-moving\n    color: #2ca02c\n    opacity: 0.22\n    label: Excess $f_2(x) \\ge f_1(x)$\n~~~"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About this Wiki",
+    "objectID": "doc/Examples/example2.html",
+    "href": "doc/Examples/example2.html",
+    "title": "How to use LaTeX syntax",
     "section": "",
-    "text": "MKReyesH"
+    "text": "Scientific articles and notes are often written in LaTeX. In this template, text from a LaTeX document can be used alongside Markdown in the same .qmd file. Start with the YAML header described in the previous guide, then paste the contents of the LaTeX document body below it.\nPandoc reads the LaTeX it recognizes, and Quarto renders it together with the Markdown on the page. The examples below show some common uses, including how LaTeX labels become Quarto cross-references."
   },
   {
-    "objectID": "about.html#ai-assistance",
-    "href": "about.html#ai-assistance",
-    "title": "About this Wiki",
-    "section": "AI assistance",
-    "text": "AI assistance\nGemini for Education, accessed through a university Google Workspace for Education account, and ChatGPT, accessed through ChatGPT for Academic Researchers, assisted with writing and revising the template’s filters."
+    "objectID": "doc/Examples/example2.html#this-is-a-subsection",
+    "href": "doc/Examples/example2.html#this-is-a-subsection",
+    "title": "How to use LaTeX syntax",
+    "section": "This is a subsection",
+    "text": "This is a subsection\n\nThis is a sub-subsection\nA heading can be linked by its identifier. For example, [this section](#sections-and-subsections) links to this section. To give a heading a specific identifier, place a \\label{...} after it. The heading below can be linked with [Figures and Tables](#sec-labeled-content), which takes you to Figures and Tables.\n\\section{Figures and Tables}\n\\label{labeled-content}"
+  },
+  {
+    "objectID": "doc/Examples/example2.html#footnotes",
+    "href": "doc/Examples/example2.html#footnotes",
+    "title": "How to use LaTeX syntax",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThis footnote was written in LaTeX.↩︎"
   }
 ]

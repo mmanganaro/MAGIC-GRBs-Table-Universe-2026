@@ -1,0 +1,17 @@
+{
+  "8447519": {
+    "main_id": "Fermi bn140206304",
+    "names": [
+      "GRB 140206A"
+    ],
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=Fermi%20bn140206304",
+    "otype": "gB",
+    "object_type": "Gamma-ray Burst",
+    "ra_deg": 145.32041666666666,
+    "dec_deg": 66.76186111111112,
+    "redshift": 2.739,
+    "distance": null,
+    "distance_unit": null,
+    "update_date": "2026-09-11"
+  }
+}
