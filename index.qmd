@@ -30,13 +30,12 @@ col 2: header=$t_\text{delay}$, number
 col 3: header=$t_\text{obs}$, number
 col 4: header=$E_\text{min}$, number, units(GeV:1,eV:1e9)
 col 5: header=$E_\text{max}$, number, units(GeV:1,eV:1e9)
-col 6: header="Energy range", string, filter
-col 7: header=$F_\text{max}$, number, units(erg/cm^2/s:1)
-col 8: header=$z_\text{dmin}$, number
-col 9: header=$z_\text{dmax}$, number
-col 10: header="Type", string, filter
-col 11: header="Detection", string, filter
-col 12: header="Reference", string, value(sep: ";")="[@{input}]"
+col 6: header=$F_\text{max}$, number, units(erg/cm^2/s:1)
+col 7: header=$z_\text{dmin}$, number
+col 8: header=$z_\text{dmax}$, number
+col 9: header="Type", string, filter
+col 10: header="Detection", string, filter
+col 11: header="Reference", string, value(sep: ";")="[@{input}]"
 ~~~
 
 ## Column definitions and notes
