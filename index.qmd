@@ -16,7 +16,28 @@ Compilation of published observational results from the MAGIC Collaboration, inc
 
 ## Observational results
 
-...
+~~~ {.dynamic-table}
+src: data/table.dat
+delimiter: whitespace
+comment: "#"
+header-row: true
+searchable: true
+sortable: true
+per-page: 50
+col 0: header="Source", string, value="[GRB {input}]{.simbad}"
+col 1: header=$z$, number
+col 2: header=$t_\text{delay}$, number
+col 3: header=$t_\text{obs}$, number
+col 4: header=$E_\text{min}$, number, units(GeV:1,eV:1e9)
+col 5: header=$E_\text{max}$, number, units(GeV:1,eV:1e9)
+col 6: header="Energy range", string, filter
+col 7: header=$F_\text{max}$, number, units(erg/cm^2/s:1)
+col 8: header=$z_\text{dmin}$, number
+col 9: header=$z_\text{dmax}$, number
+col 10: header="Type", string, filter
+col 11: header="Detection", string, filter
+col 12: header="Reference", string, value(sep: ";")="[@{input}]"
+~~~
 
 ## Column definitions and notes
 
@@ -33,15 +54,4 @@ The ASCII file uses tabs as delimiters, `NA` for unavailable values, and scienti
 
 **Important:** The values are reproduced from the supplied compilation. Consult the original publications before using them for quantitative comparisons, as analysis assumptions (e.g. spectrum and redshift) may differ. No unit conversions or scientific corrections have been applied.
 
-## References
-
-1. [Flux Upper Limit on Gamma-Ray Emission by GRB 050713a from MAGIC Telescope Observations](https://ui.adsabs.harvard.edu/abs/2006ApJ...641L...9A). BibTeX key: `2006ApJ...641L...9A`.
-2. [MAGIC observation of the GRB 080430 afterglow](https://ui.adsabs.harvard.edu/abs/2010A&A...517A...5A). BibTeX key: `2010AeA...517A...5A`.
-3. [MAGIC upper limits on the GRB 090102 afterglow](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3103A). BibTeX key: `2014MNRAS.437.3103A`.
-4. [MAGIC observation of GRB090102](https://ui.adsabs.harvard.edu/abs/2009arXiv0907.0996G). BibTeX key: `2009arXiv0907.0996G`.
-5. [Testing the ubiquitous presence of very high energy emission in gamma-ray bursts with the MAGIC telescopes](https://ui.adsabs.harvard.edu/abs/2025A&A...700A..96A). BibTeX key: `2025AeA...700A..96A`.
-6. [MAGIC Observations of the Nearby Short Gamma-Ray Burst GRB 160821B](https://ui.adsabs.harvard.edu/abs/2021ApJ...908...90A). BibTeX key: `2021ApJ...908...90A`.
-7. [Teraelectronvolt emission from the gamma-ray burst GRB 190114C](https://ui.adsabs.harvard.edu/abs/2019Natur.575..455M). BibTeX key: `2019Natur.575..455M`.
-8. MAGIC observations of relatively low luminosity long GRB 190829A and GRB 201015A (submitted for publication, 2026; no public link supplied). BibTeX key: `YusukeSuda2026`.
-9. [Observation of a relatively low luminosity long duration GRB 201015A by the MAGIC telescopes](https://ui.adsabs.harvard.edu/abs/2022icrc.confE.797S). BibTeX key: `2022icrc.confE.797S`.
 10. [MAGIC detection of GRB 201216C at z = 1.1](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.5856A). BibTeX key: `2024MNRAS.527.5856A`.
