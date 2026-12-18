@@ -45,5 +45,5 @@ GRB	z	T_delay_s	obs_time_s	E_range	F_max_erg_cm-2_s-1	Zd_min_deg	Zd_max_deg	type
 181225A	NA	115916	5235	300-1020		5.84e-12	46.7	62.6	Long	ULs	2025AeA...700A..96A
 190114C	0.425	58	15855	0.3-1000		5e-8	55.6	80	Long	Detected	2019Natur.575..455M
 190829A	0.078	109624	NA	NA  NA	37.7	59.6	Long	hint_of_detection	YusukeSuda2026;2025AeA...700A..96A
-201015A	0.42	33	14400	>140 NA	24	48	Long	hint_of_detection	2022icrc.confE.797S;YusukeSuda2026
-201216C	1.1	56	144	70	200		9.83e-10	17	46.3	Long	Detected	2024MNRAS.527.5856A
+201015A	0.42	33	14400	>140 NA	24 48	Long	hint_of_detection	2022icrc.confE.797S;YusukeSuda2026
+201216C	1.1	56	144	70-200		9.83e-10	17 46.3	Long	Detected	2024MNRAS.527.5856A
