@@ -1,6 +1,6 @@
 # MAGIC GRB observational results (2005-2026)
 # Units: seconds, GeV, erg cm^-2 s^-1, degrees. NA = unavailable.
-# energy_kind: range, gt (strict lower threshold), pending publication.
+# energy_range: range, gt (strict lower threshold), pending publication.
 # Pending source values: GRB 190829A observation time, energy, flux; GRB 201015A flux.
 # Reference IDs match references.bib; multiple IDs separated by semicolons.
 GRB	z	T_delay_s	obs_time_s	E_min_GeV	E_max_GeV	energy_range	F_max_erg_cm-2_s-1	Zd_min_deg	Zd_max_deg	type	detection	reference_ids
